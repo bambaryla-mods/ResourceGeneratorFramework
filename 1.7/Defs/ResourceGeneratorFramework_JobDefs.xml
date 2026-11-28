@@ -3,8 +3,8 @@
 
   <JobDef>
     <!-- this needs to keep the name -->
-    <defName>CVN_OperateResourceDrill</defName>
-    <driverClass>CVN_EnhancedResourceDrill.JobDriver_OperateResourceDrill</driverClass>
+    <defName>Bamba_OperateResourceDrill</defName>
+    <driverClass>BambaResourceGenerator.JobDriver_OperateResourceDrill</driverClass>
     <reportString>drilling at TargetA.</reportString>
     <allowOpportunisticPrefix>true</allowOpportunisticPrefix>
   </JobDef>

@@ -6,7 +6,7 @@ using UnityEngine;
 using Verse;
 using Verse.AI.Group;
 
-namespace CVN_EnhancedResourceDrill
+namespace BambaResourceGenerator
 {
     public enum DrillAction
     {

@@ -3,7 +3,7 @@ using RimWorld;
 using Verse;
 using Verse.AI;
 
-namespace CVN_EnhancedResourceDrill
+namespace BambaResourceGenerator
 {
     public class JobDriver_OperateResourceDrill : JobDriver
     {

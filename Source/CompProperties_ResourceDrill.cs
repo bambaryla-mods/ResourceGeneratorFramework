@@ -2,7 +2,7 @@ using System.Collections.Generic;
 using UnityEngine;
 using Verse;
 
-namespace CVN_EnhancedResourceDrill
+namespace BambaResourceGenerator
 {
     public class CompProperties_ResourceDrill : CompProperties
     {

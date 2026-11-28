@@ -1,7 +1,7 @@
 ﻿using System.Collections.Generic;
 using Verse;
 
-namespace CVN_EnhancedResourceDrill
+namespace BambaResourceGenerator
 {
     public static class StaticCollectionCached
     {

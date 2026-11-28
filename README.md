@@ -21,8 +21,8 @@ Manual drills are worked by pawns assigned to the WorkGiverDef's work type. Work
 ## Using it in your mod
 
 1. Add Resource Generator Framework as a dependency (`bambaryla.resourcegeneratorframework`).
-2. Give your building `ThingDef` the `CVN_EnhancedResourceDrill.CompProperties_ResourceDrill` comp and the `CVN_EnhancedResourceDrill.ITab_ResourceDrill` inspector tab.
-3. For manual drills, add a `WorkGiverDef` with `giverClass` `CVN_EnhancedResourceDrill.WorkGiver_DrillAtResourceDrill` and a `CVN_EnhancedResourceDrill.DefModExtension_ResourceDrill` that names your drill and the `CVN_OperateResourceDrill` job.
+2. Give your building `ThingDef` the `BambaResourceGenerator.CompProperties_ResourceDrill` comp and the `BambaResourceGenerator.ITab_ResourceDrill` inspector tab.
+3. For manual drills, add a `WorkGiverDef` with `giverClass` `BambaResourceGenerator.WorkGiver_DrillAtResourceDrill` and a `BambaResourceGenerator.DefModExtension_ResourceDrill` that names your drill and the `Bamba_OperateResourceDrill` job.
 
 `1.7/Defs/example.xml` has a full commented-out drill. A minimal WorkGiverDef:
 
@@ -30,7 +30,7 @@ Manual drills are worked by pawns assigned to the WorkGiverDef's work type. Work
 <WorkGiverDef>
   <defName>MyMod_DrillAtMyDrill</defName>
   <label>drill at resource drill</label>
-  <giverClass>CVN_EnhancedResourceDrill.WorkGiver_DrillAtResourceDrill</giverClass>
+  <giverClass>BambaResourceGenerator.WorkGiver_DrillAtResourceDrill</giverClass>
   <workType>Mining</workType>
   <priorityInType>50</priorityInType>
   <verb>drill</verb>
@@ -39,9 +39,9 @@ Manual drills are worked by pawns assigned to the WorkGiverDef's work type. Work
     <li>Manipulation</li>
   </requiredCapacities>
   <modExtensions>
-    <li Class="CVN_EnhancedResourceDrill.DefModExtension_ResourceDrill">
+    <li Class="BambaResourceGenerator.DefModExtension_ResourceDrill">
       <DrillThingDef>MyMod_Drill</DrillThingDef>
-      <DrillJobDef>CVN_OperateResourceDrill</DrillJobDef>
+      <DrillJobDef>Bamba_OperateResourceDrill</DrillJobDef>
     </li>
   </modExtensions>
 </WorkGiverDef>
@@ -62,7 +62,7 @@ Fields on `CompProperties_ResourceDrill`, with defaults:
 
 | Field | Default | What it does |
 |---|---|---|
-| `operateJobDef` | none | Set to `CVN_OperateResourceDrill`. Required for manual drills. |
+| `operateJobDef` | none | Set to `Bamba_OperateResourceDrill`. Required for manual drills. |
 | `isAutomatic` | `false` | Drill works without pawns. |
 | `tickInterval` / `workPerInterval` | `60` / `1` | Automatic drills add `workPerInterval` work every `tickInterval` ticks. |
 | `gridWidth` / `gridHeight` | `2` / `2` | Grid size. Both must be at least 1. |
@@ -97,7 +97,7 @@ Players get two global multipliers in the mod settings: yield and work amount.
 
 With [LFS] UI Rethemed - Core active, the drill tab is drawn with its widgets. The code is a separate assembly in `Source/UIRethemedCompat`, compiled against `UIRethemedCore.dll` and loaded only through `LoadFolders.xml` (`IfModActive`), so there is no hard dependency. If the themed draw throws, the tab falls back to the vanilla look and logs one warning.
 
-Build both assemblies with `dotnet build Source/UIRethemedCompat/CVN_EnhancedResourceDrill.UIRethemed.csproj -c Release`. It needs the Core mod from the Workshop (3832843406) or `-p:LfsCoreDir=<path>`.
+Build both assemblies with `dotnet build Source/UIRethemedCompat/BambaResourceGenerator.UIRethemed.csproj -c Release`. It needs the Core mod from the Workshop (3832843406) or `-p:LfsCoreDir=<path>`.
 
 ## Credits
 

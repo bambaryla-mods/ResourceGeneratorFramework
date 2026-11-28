@@ -2,7 +2,7 @@
 using Verse;
 using Verse.AI;
 
-namespace CVN_EnhancedResourceDrill
+namespace BambaResourceGenerator
 {
     public class WorkGiver_DrillAtResourceDrill : WorkGiver_Scanner
     {

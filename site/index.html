@@ -114,15 +114,15 @@
     &lt;li&gt;PlaceWorker_PreventInteractionSpotOverlap&lt;/li&gt;
   &lt;/placeWorkers&gt;
   &lt;inspectorTabs&gt;
-    &lt;li&gt;CVN_EnhancedResourceDrill.ITab_ResourceDrill&lt;/li&gt;
+    &lt;li&gt;BambaResourceGenerator.ITab_ResourceDrill&lt;/li&gt;
   &lt;/inspectorTabs&gt;
   &lt;comps&gt;
     &lt;li Class="CompProperties_Power"&gt;
       &lt;compClass&gt;CompPowerTrader&lt;/compClass&gt;
       &lt;basePowerConsumption&gt;2000&lt;/basePowerConsumption&gt;
     &lt;/li&gt;
-    &lt;li Class="CVN_EnhancedResourceDrill.CompProperties_ResourceDrill"&gt;
-      &lt;operateJobDef&gt;CVN_OperateResourceDrill&lt;/operateJobDef&gt;
+    &lt;li Class="BambaResourceGenerator.CompProperties_ResourceDrill"&gt;
+      &lt;operateJobDef&gt;Bamba_OperateResourceDrill&lt;/operateJobDef&gt;
       &lt;gridWidth&gt;3&lt;/gridWidth&gt;
       &lt;gridHeight&gt;2&lt;/gridHeight&gt;
       &lt;preciseDrilling&gt;1&lt;/preciseDrilling&gt;
@@ -144,11 +144,11 @@
 &lt;/ThingDef&gt;</code></pre>
 
   <h3>Work giver</h3>
-  <p>One per manual drill. <code>DrillThingDef</code> points at your building; <code>DrillJobDef</code> is always <code>CVN_OperateResourceDrill</code>.</p>
+  <p>One per manual drill. <code>DrillThingDef</code> points at your building; <code>DrillJobDef</code> is always <code>Bamba_OperateResourceDrill</code>.</p>
 <pre><code>&lt;WorkGiverDef&gt;
   &lt;defName&gt;MyMod_DrillAtMyDrill&lt;/defName&gt;
   &lt;label&gt;drill at resource drill&lt;/label&gt;
-  &lt;giverClass&gt;CVN_EnhancedResourceDrill.WorkGiver_DrillAtResourceDrill&lt;/giverClass&gt;
+  &lt;giverClass&gt;BambaResourceGenerator.WorkGiver_DrillAtResourceDrill&lt;/giverClass&gt;
   &lt;workType&gt;Mining&lt;/workType&gt;
   &lt;priorityInType&gt;50&lt;/priorityInType&gt;
   &lt;verb&gt;drill&lt;/verb&gt;
@@ -158,9 +158,9 @@
   &lt;/requiredCapacities&gt;
   &lt;canBeDoneByMechs&gt;true&lt;/canBeDoneByMechs&gt;
   &lt;modExtensions&gt;
-    &lt;li Class="CVN_EnhancedResourceDrill.DefModExtension_ResourceDrill"&gt;
+    &lt;li Class="BambaResourceGenerator.DefModExtension_ResourceDrill"&gt;
       &lt;DrillThingDef&gt;MyMod_Drill&lt;/DrillThingDef&gt;
-      &lt;DrillJobDef&gt;CVN_OperateResourceDrill&lt;/DrillJobDef&gt;
+      &lt;DrillJobDef&gt;Bamba_OperateResourceDrill&lt;/DrillJobDef&gt;
     &lt;/li&gt;
   &lt;/modExtensions&gt;
 &lt;/WorkGiverDef&gt;</code></pre>
@@ -168,13 +168,13 @@
 
 <section id="fields">
   <h2>Field reference</h2>
-  <p>Every field on <code>CVN_EnhancedResourceDrill.CompProperties_ResourceDrill</code>. Leave a field out to keep its default.</p>
+  <p>Every field on <code>BambaResourceGenerator.CompProperties_ResourceDrill</code>. Leave a field out to keep its default.</p>
 
   <h3>Work and automation</h3>
   <table class="fields">
     <thead><tr><th>Field</th><th>Default</th><th>Meaning</th></tr></thead>
     <tbody>
-      <tr><td><code>operateJobDef</code></td><td>none</td><td>Set to <code>CVN_OperateResourceDrill</code>. Required for manual drills.</td></tr>
+      <tr><td><code>operateJobDef</code></td><td>none</td><td>Set to <code>Bamba_OperateResourceDrill</code>. Required for manual drills.</td></tr>
       <tr><td><code>isAutomatic</code></td><td>false</td><td>The drill works on its own instead of using pawns.</td></tr>
       <tr><td><code>tickInterval</code></td><td>60</td><td>Automatic drills: how often, in ticks, work is added.</td></tr>
       <tr><td><code>workPerInterval</code></td><td>1</td><td>Automatic drills: work added each interval.</td></tr>

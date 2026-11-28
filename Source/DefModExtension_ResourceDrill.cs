@@ -1,6 +1,6 @@
 ﻿using Verse;
 
-namespace CVN_EnhancedResourceDrill;
+namespace BambaResourceGenerator;
 
 public class DefModExtension_ResourceDrill : DefModExtension
 {

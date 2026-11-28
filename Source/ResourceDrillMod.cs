@@ -2,7 +2,7 @@
 using UnityEngine;
 using Verse;
 
-namespace CVN_EnhancedResourceDrill;
+namespace BambaResourceGenerator;
 
 public class ResourceDrillMod : Mod
 {
@@ -11,7 +11,7 @@ public class ResourceDrillMod : Mod
     public ResourceDrillMod(ModContentPack content) : base(content)
     {
         settings = GetSettings<ResourceDrillSetting>();
-        new Harmony("CVN.EnhancedResourceDrill").PatchAll();
+        new Harmony("bambaryla.resourcegeneratorframework").PatchAll();
     }
     
     public override void DoSettingsWindowContents(Rect inRect)

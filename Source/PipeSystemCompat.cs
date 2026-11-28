@@ -5,7 +5,7 @@ using System.Reflection;
 using RimWorld;
 using Verse;
 
-namespace CVN_EnhancedResourceDrill
+namespace BambaResourceGenerator
 {
     // Soft dependency on Vanilla Expanded Framework's PipeSystem, accessed via reflection only.
     public static class PipeSystemCompat

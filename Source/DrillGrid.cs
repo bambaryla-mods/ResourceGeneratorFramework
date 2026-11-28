@@ -3,7 +3,7 @@ using System.Linq;
 using UnityEngine;
 using Verse;
 
-namespace CVN_EnhancedResourceDrill
+namespace BambaResourceGenerator
 {
     public enum CellHazard
     {

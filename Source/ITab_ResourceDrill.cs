@@ -2,7 +2,7 @@ using RimWorld;
 using UnityEngine;
 using Verse;
 
-namespace CVN_EnhancedResourceDrill;
+namespace BambaResourceGenerator;
 
 public class ITab_ResourceDrill : ITab
 {

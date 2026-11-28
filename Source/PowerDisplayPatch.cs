@@ -3,7 +3,7 @@ using HarmonyLib;
 using RimWorld;
 using Verse;
 
-namespace CVN_EnhancedResourceDrill;
+namespace BambaResourceGenerator;
 
 // The build info card reads basePowerConsumption from CompProperties_Power, which is the depth-1 figure.
 // Swap the "Power needed" entry for the draw the drill starts at (startDepth).

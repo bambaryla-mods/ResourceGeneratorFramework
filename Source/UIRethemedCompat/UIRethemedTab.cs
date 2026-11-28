@@ -4,7 +4,7 @@ using UIRethemed.Core;
 using UnityEngine;
 using Verse;
 
-namespace CVN_EnhancedResourceDrill.UIRethemed;
+namespace BambaResourceGenerator.UIRethemed;
 
 // Draws the drill tab with [LFS] UI Rethemed - Core's widgets so it matches the themed inspector tabs: rounded window,
 // hex title bar, stat strip, rounded grid cells, themed buttons and queue cards. Mirrors how UI Rethemed - Inspector Tabs

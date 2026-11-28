@@ -1,7 +1,7 @@
 ﻿using UnityEngine;
 using Verse;
 
-namespace CVN_EnhancedResourceDrill;
+namespace BambaResourceGenerator;
 
 [StaticConstructorOnStartup]
 public static class StaticAssetCached

@@ -48,7 +48,7 @@
       <li>PlaceWorker_PreventInteractionSpotOverlap</li>
     </placeWorkers>
     <inspectorTabs>
-      <li>CVN_EnhancedResourceDrill.ITab_ResourceDrill</li>
+      <li>BambaResourceGenerator.ITab_ResourceDrill</li>
     </inspectorTabs>
     <drawPlaceWorkersWhileSelected>true</drawPlaceWorkersWhileSelected>
     <researchPrerequisites>
@@ -68,8 +68,8 @@
         <basePowerConsumption>20000</basePowerConsumption>
       </li>
       <li Class="CompProperties_CreatesInfestations" />
-      <li Class="CVN_EnhancedResourceDrill.CompProperties_ResourceDrill">
-        <operateJobDef>CVN_OperateResourceDrill</operateJobDef>
+      <li Class="BambaResourceGenerator.CompProperties_ResourceDrill">
+        <operateJobDef>Bamba_OperateResourceDrill</operateJobDef>
         <isAutomatic>false</isAutomatic>
         <tickInterval>60</tickInterval>
         <workPerInterval>1</workPerInterval>

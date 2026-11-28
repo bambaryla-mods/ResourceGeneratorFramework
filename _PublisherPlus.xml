@@ -20,6 +20,5 @@
     <!-- C# source; players only need the built DLLs -->
     <exclude>Source</exclude>
     <!-- Stale build backup -->
-    <exclude>1.7\Assemblies\CVN_EnhancedResourceDrill.dll.bak</exclude>
   </Excluded>
 </Configuration>

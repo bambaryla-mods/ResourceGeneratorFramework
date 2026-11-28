@@ -1,7 +1,7 @@
 ﻿using RimWorld;
 using Verse;
 
-namespace CVN_EnhancedResourceDrill
+namespace BambaResourceGenerator
 {
     [DefOf]
     public static class ResourceDrill_DefOf
